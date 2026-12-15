@@ -1,4 +1,4 @@
-# DoorPlus-API
+<img src=".github/readme/banner.svg" width="100%" alt="Door+ API: public API of Door+ for your own Paper plugins. Java 21, Paper 1.21.4+, JitPack, semantic versioning.">
 
 Public API of **Door+**, the animated doors plugin for Paper. It contains only interfaces, enums, records and
 events (package `io.github.cristiaaaaan.doorplus.api`). The Door+ plugin jar ships the same classes at the same
@@ -6,6 +6,8 @@ version, so your plugin compiles against this artifact and finds the implementat
 
 - Java 21, Paper 1.21.4 or newer.
 - Semantic versioning: the Git tag is the version; an incompatible change raises the major version.
+
+<img src=".github/readme/features.svg" width="100%" alt="Entry points: doors(), access(), triggers(), groups(), hooks(); 12 synchronous events; lookups from any thread, futures completed on the main thread.">
 
 ## Dependency
 
